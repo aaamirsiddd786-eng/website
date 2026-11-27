@@ -1,0 +1,87 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+header {
+    background-color: #c62828;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.hero {
+    background-color: #ffe5e5;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    color: #c62828;
+    font-size: 35px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #c62828;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section {
+    padding: 30px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+input, select {
+    display: block;
+    width: 80%;
+    max-width: 350px;
+    padding: 12px;
+    margin: 12px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #c62828;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8e0000;
+}
+
+#donorList {
+    margin-top: 20px;
+}
+
+.donor-card {
+    background-color: #ffe5e5;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 350px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+}
